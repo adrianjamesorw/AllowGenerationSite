@@ -32,3 +32,6 @@ Allow Generation is a clothing e-commerce website. Customers browse the catalog,
 
 ## Security
 Never commit your `.env` file. It holds your database password, JWT secret and Payfast merchant key. This repository includes only `.env.example`.
+## Live Demo
+Check out the live site here: [visit website](https://allowgeneration.com/) 
+
